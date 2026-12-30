@@ -1,0 +1,34 @@
+/*
+ * Name: pramit muzumdar
+ * PDF: 50 Game-Development Exercises in C and C++
+ * Game 48: Arcade Menu
+ */
+#include <iostream>
+using namespace std;
+
+int main() {
+    int c, n, m;
+    cout << "Name: pramit muzumdar\n";
+    cout << "[pramit muzumdar] 1 Add 2 Even/Odd 3 Square: ";
+    cin >> c;
+    switch (c) {
+        case 1:
+            cout << "[pramit muzumdar] Two numbers: ";
+            cin >> n >> m;
+            cout << "Sum " << n + m << "\n";
+            break;
+        case 2:
+            cout << "[pramit muzumdar] Number: ";
+            cin >> n;
+            cout << (n % 2 == 0 ? "Even\n" : "Odd\n");
+            break;
+        case 3:
+            cout << "[pramit muzumdar] Number: ";
+            cin >> n;
+            cout << "Square " << n * n << "\n";
+            break;
+        default:
+            cout << "Invalid\n";
+    }
+    return 0;
+}
